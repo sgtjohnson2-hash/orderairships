@@ -28,6 +28,16 @@ public class EntityFlyingMachineSeat : EntityBoatSeat
         };
     }
 
+    /// <summary>
+    /// Vanilla rideable seats only take players (EntityRideableSeat.CanMount). Aircraft crews can be NPCs, so any
+    /// creature may take a free seat here; players still go through the vanilla checks.
+    /// </summary>
+    public override bool CanMount(EntityAgent entityAgent)
+    {
+        if (entityAgent is EntityPlayer) return base.CanMount(entityAgent);
+        return Passenger == null || Passenger == entityAgent;
+    }
+
     void Warn(IAircraft plane)
     {
         if ((plane as Vintagestory.API.Common.Entities.Entity)?.Api is not ICoreClientAPI capi || capi.World.Player?.Entity != Passenger) return;

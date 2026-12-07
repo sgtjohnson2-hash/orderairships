@@ -16,7 +16,7 @@ const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "flyingmachine-gen-"));
 try {
   fs.cpSync(path.join(repo, "tools"), path.join(tmp, "tools"), { recursive: true });
   fs.cpSync(path.join(repo, assets), path.join(tmp, assets), { recursive: true });
-  for (const script of ["flyingmachine_model.js", "item_shapes.js", "dash_textures.js"]) {
+  for (const script of ["flyingmachine_model.js", "item_shapes.js", "dash_textures.js", "airship_model.js"]) {
     execFileSync(process.execPath, [path.join(tmp, "tools", script)], { stdio: ["ignore", "ignore", "inherit"] });
   }
 

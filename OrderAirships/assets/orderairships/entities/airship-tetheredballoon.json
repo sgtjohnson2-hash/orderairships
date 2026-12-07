@@ -1,0 +1,193 @@
+{
+	"code": "airship-tetheredballoon",
+	"class": "EntityAirship",
+	"tags": [
+		"inanimate",
+		"vehicle"
+	],
+	"weight": 230,
+	"attributes": {
+		"shouldSwivelFromMotion": false,
+		"disassemblyTools": [
+			"game:wrench-iron",
+			"game:wrench-meteoriciron",
+			"game:wrench-steel"
+		],
+		"disassembly": {
+			"seconds": 8,
+			"tickSound": "game:sounds/effect/latch",
+			"tickInterval": 0.6,
+			"doneSound": "game:sounds/player/build"
+		},
+		"constructionEntity": "orderairships:airship-tetheredballoon-site",
+		"speedMultiplier": 1,
+		"airship": {
+			"liftKg": 520,
+			"emptyKg": 230,
+			"ceiling": 140,
+			"maxClimb": 0.04,
+			"maxSink": 0.06,
+			"fuelCapacitySeconds": 1200,
+			"burnerAt": [
+				0,
+				2.5999999999999996,
+				0
+			],
+			"tether": {
+				"length": 32
+			}
+		},
+		"swimmingOffsetY": 0.4,
+		"requiresPaddlingTool": false,
+		"rightClickPickup": false,
+		"mountAnimations": {
+			"idle": "sitboatidle",
+			"ready": "",
+			"forwards": "",
+			"backwards": ""
+		}
+	},
+	"hitboxSize": {
+		"x": 1.5,
+		"y": 1.1,
+		"z": 1.5
+	},
+	"behaviorConfigs": {
+		"passivephysicsmultibox": {
+			"collisionBoxes": [
+				{
+					"x1": -0.75,
+					"y1": 0,
+					"z1": -0.75,
+					"x2": 0.75,
+					"y2": 1.1,
+					"z2": 0.75
+				}
+			],
+			"groundDragFactor": 0,
+			"airDragFallingFactor": 0,
+			"gravityFactor": 0
+		},
+		"creaturecarrier": {
+			"seats": [
+				{
+					"apName": "PilotAP",
+					"controllable": true,
+					"bodyYawLimit": 0.8,
+					"eyeHeight": 1
+				},
+				{
+					"apName": "PassengerAP",
+					"bodyYawLimit": 0.8,
+					"eyeHeight": 1
+				}
+			]
+		},
+		"rideableaccessories": {
+			"dropContentsOnDeath": true,
+			"wearableSlots": [
+				{
+					"code": "Pilot Seat",
+					"forCategoryCodes": [],
+					"attachmentPointCode": "PilotAP",
+					"emptyInteractPassThrough": true
+				},
+				{
+					"code": "Passenger Seat",
+					"forCategoryCodes": [],
+					"attachmentPointCode": "PassengerAP",
+					"emptyInteractPassThrough": true
+				}
+			]
+		},
+		"selectionboxes": {
+			"selectionBoxes": [
+				"PilotAP",
+				"PassengerAP"
+			]
+		}
+	},
+	"client": {
+		"size": 1,
+		"renderer": "Shape",
+		"shape": {
+			"base": "orderairships:entity/airship-tetheredballoon"
+		},
+		"textures": {
+			"wood": {
+				"base": "game:block/wood/debarked/oak"
+			},
+			"planks": {
+				"base": "game:block/wood/planks/aged1"
+			},
+			"planks2": {
+				"base": "game:block/wood/planks/birch1"
+			},
+			"basket": {
+				"base": "game:block/cloth/burlap/sides"
+			},
+			"fabric": {
+				"base": "game:block/cloth/linen/normal1"
+			},
+			"band": {
+				"base": "game:block/cloth/linen/village/darkbrown"
+			},
+			"patch": {
+				"base": "game:block/cloth/linen/brown"
+			},
+			"rope": {
+				"base": "game:block/cloth/reedrope"
+			},
+			"iron": {
+				"base": "game:block/metal/sheet/iron1"
+			},
+			"rust": {
+				"base": "game:block/metal/corroded/rusty1"
+			},
+			"soot": {
+				"base": "game:block/metal/sheet/lead1"
+			}
+		},
+		"animations": [],
+		"behaviors": [
+			{
+				"code": "repulseagents"
+			},
+			{
+				"code": "passivephysicsmultibox"
+			},
+			{
+				"code": "interpolateposition"
+			},
+			{
+				"code": "selectionboxes"
+			},
+			{
+				"code": "rideableaccessories"
+			},
+			{
+				"code": "creaturecarrier"
+			}
+		]
+	},
+	"server": {
+		"behaviors": [
+			{
+				"code": "repulseagents"
+			},
+			{
+				"code": "passivephysicsmultibox"
+			},
+			{
+				"code": "selectionboxes"
+			},
+			{
+				"code": "rideableaccessories"
+			},
+			{
+				"code": "creaturecarrier"
+			}
+		]
+	},
+	"sounds": {}
+}

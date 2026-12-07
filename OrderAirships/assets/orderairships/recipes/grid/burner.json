@@ -1,0 +1,36 @@
+[
+	{
+		"ingredientPattern": "PNP",
+		"ingredients": {
+			"P": {
+				"type": "item",
+				"code": "game:metalplate-*",
+				"name": "platemetal",
+				"allowedVariants": [
+					"iron",
+					"meteoriciron",
+					"steel"
+				],
+				"quantity": 1
+			},
+			"N": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-*",
+				"name": "nailmetal",
+				"allowedVariants": [
+					"iron",
+					"meteoriciron",
+					"steel"
+				],
+				"quantity": 1
+			}
+		},
+		"width": 3,
+		"height": 1,
+		"output": {
+			"type": "item",
+			"code": "orderairships:burner",
+			"quantity": 1
+		}
+	}
+]

@@ -90,7 +90,7 @@ const items = {
   chaindrive: { src: plane, names: ["CrankSprocketA", "CrankSprocketB", "PropSprocketA", "PropSprocketB", "ChainL", "ChainR"] },
   wing: { src: plane, names: ["S3LowerWing"] },
   trestles: { src: site, names: ["TrestleBar0", "TrestleLeg000", "TrestleLeg001", "TrestleLeg010", "TrestleLeg011"] },
-  orderairships: { src: plane, names: ["S1Frame", "S2Gear", "S3LowerWing", "S4UpperWing", "S5Engine", "S6Drive", "S7Tail", "S8Dash", "S9Seat"] },
+  flyingmachine: { src: plane, names: ["S1Frame", "S2Gear", "S3LowerWing", "S4UpperWing", "S5Engine", "S6Drive", "S7Tail", "S8Dash", "S9Seat"] },
   battery: { src: plane, names: ["Battery"] },
   dashboard: { src: plane, names: ["Dashboard"] },
   crankshaft: { build: crankshaft },

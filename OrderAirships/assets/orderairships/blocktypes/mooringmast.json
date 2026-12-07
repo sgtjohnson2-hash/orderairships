@@ -1,0 +1,66 @@
+{
+	"code": "mooringmast",
+	"class": "BlockMooringMast",
+	"attributes": {
+		"reach": 10
+	},
+	"shape": {
+		"base": "orderairships:block/mooringmast"
+	},
+	"textures": {
+		"wood": {
+			"base": "game:block/wood/debarked/oak"
+		},
+		"iron": {
+			"base": "game:block/metal/sheet/iron1"
+		},
+		"rope": {
+			"base": "game:block/cloth/reedrope"
+		}
+	},
+	"creativeinventory": {
+		"general": [
+			"*"
+		],
+		"construction": [
+			"*"
+		]
+	},
+	"blockmaterial": "Wood",
+	"drawtype": "json",
+	"faceCullMode": "NeverCull",
+	"sidesolid": {
+		"all": false
+	},
+	"sideopaque": {
+		"all": false
+	},
+	"emitsideao": {
+		"all": false
+	},
+	"lightAbsorption": 0,
+	"replaceable": 500,
+	"resistance": 2.5,
+	"collisionbox": {
+		"x1": 0.3,
+		"y1": 0,
+		"z1": 0.3,
+		"x2": 0.7,
+		"y2": 1,
+		"z2": 0.7
+	},
+	"selectionbox": {
+		"x1": 0.25,
+		"y1": 0,
+		"z1": 0.25,
+		"x2": 0.75,
+		"y2": 1,
+		"z2": 0.75
+	},
+	"sounds": {
+		"place": "game:block/planks",
+		"walk": "game:walk/wood",
+		"hit": "game:block/planks",
+		"break": "game:block/planks"
+	}
+}

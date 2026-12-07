@@ -9,17 +9,22 @@ public class FlyingMachineModSystem : ModSystem
 {
     static ICoreClientAPI? clientApi;
     Harmony? harmony;
+    HudAirship? hud;
 
     public override void Start(ICoreAPI api)
     {
         api.RegisterEntity("EntityFlyingMachine", typeof(EntityFlyingMachine));
         api.RegisterEntity("EntityFlyingMachineConstruction", typeof(EntityFlyingMachineConstruction));
         api.RegisterItemClass("ItemFlyingMachineTrestles", typeof(ItemFlyingMachineTrestles));
+        api.RegisterEntity("EntityAirship", typeof(EntityAirship));
+        api.RegisterBlockClass("BlockMooringMast", typeof(BlockMooringMast));
+        AiTaskRegistry.Register<AiTaskAirshipPilot>("orderairships-pilot");
     }
 
     public override void StartClientSide(ICoreClientAPI api)
     {
         clientApi = api;
+        hud = new HudAirship(api);
 
         // Vanilla spiller flåte-lyder (skvulp + fart gjennom vann) for ALLE båtseter og starter dem på nytt
         // hvert 0,2 s — å stoppe dem utenfra hver frame taper. Patch: sitter vi i et FlyingMachine-fly, oppfør deg som «ikke montert»
@@ -46,7 +51,7 @@ public class FlyingMachineModSystem : ModSystem
 
     static bool NowInMotionPrefix(ModSystemBoatingSoundAndRatlineStamina __instance)
     {
-        if (clientApi?.World.Player?.Entity.MountedOn is not EntityBoatSeat seat || seat.Entity is not EntityFlyingMachine) return true;
+        if (clientApi?.World.Player?.Entity.MountedOn is not EntityBoatSeat seat || seat.Entity is not (EntityFlyingMachine or EntityAirship)) return true;
         __instance.NotMounted();
         return false;
     }
@@ -54,6 +59,8 @@ public class FlyingMachineModSystem : ModSystem
     public override void Dispose()
     {
         harmony?.UnpatchAll(Mod.Info.ModID);
+        hud?.Dispose();
+        hud = null;
         clientApi = null;
     }
 }

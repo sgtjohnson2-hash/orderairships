@@ -1,0 +1,319 @@
+{
+	"code": "airship-warship",
+	"class": "EntityAirship",
+	"tags": [
+		"inanimate",
+		"vehicle"
+	],
+	"weight": 2100,
+	"attributes": {
+		"shouldSwivelFromMotion": false,
+		"disassemblyTools": [
+			"game:wrench-iron",
+			"game:wrench-meteoriciron",
+			"game:wrench-steel"
+		],
+		"disassembly": {
+			"seconds": 8,
+			"tickSound": "game:sounds/effect/latch",
+			"tickInterval": 0.6,
+			"doneSound": "game:sounds/player/build"
+		},
+		"constructionEntity": "orderairships:airship-warship-site",
+		"speedMultiplier": 1,
+		"airship": {
+			"liftKg": 3600,
+			"emptyKg": 2100,
+			"ceiling": 200,
+			"maxClimb": 0.035,
+			"maxSink": 0.05,
+			"heatRise": 0.04,
+			"heatLoss": 0.008,
+			"fuelCapacitySeconds": 7200,
+			"windDrift": 0.018,
+			"cargoSlotKg": 12,
+			"engine": {
+				"maxSpeed": 0.1,
+				"thrustAccel": 0.012,
+				"throttleRate": 0.3,
+				"fuelRate": 1.2,
+				"turnRate": 0.2
+			},
+			"burnerAt": [
+				0,
+				2,
+				0
+			]
+		},
+		"swimmingOffsetY": 0.4,
+		"requiresPaddlingTool": false,
+		"rightClickPickup": false,
+		"mountAnimations": {
+			"idle": "sitboatidle",
+			"ready": "",
+			"forwards": "",
+			"backwards": ""
+		}
+	},
+	"hitboxSize": {
+		"x": 2.6,
+		"y": 1.3,
+		"z": 2.6
+	},
+	"behaviorConfigs": {
+		"passivephysicsmultibox": {
+			"collisionBoxes": [
+				{
+					"x1": -1.3,
+					"y1": 0,
+					"z1": 0,
+					"x2": 1.3,
+					"y2": 1.3,
+					"z2": 4.5
+				},
+				{
+					"x1": -1.3,
+					"y1": 0,
+					"z1": -4.5,
+					"x2": 1.3,
+					"y2": 1.3,
+					"z2": 0
+				}
+			],
+			"groundDragFactor": 0,
+			"airDragFallingFactor": 0,
+			"gravityFactor": 0
+		},
+		"creaturecarrier": {
+			"seats": [
+				{
+					"apName": "PilotAP",
+					"controllable": true,
+					"bodyYawLimit": 0.8,
+					"eyeHeight": 1
+				},
+				{
+					"apName": "Crew1AP",
+					"bodyYawLimit": 0.8,
+					"eyeHeight": 1
+				},
+				{
+					"apName": "Crew2AP",
+					"bodyYawLimit": 0.8,
+					"eyeHeight": 1
+				},
+				{
+					"apName": "Crew3AP",
+					"bodyYawLimit": 0.8,
+					"eyeHeight": 1
+				},
+				{
+					"apName": "Crew4AP",
+					"bodyYawLimit": 0.8,
+					"eyeHeight": 1
+				},
+				{
+					"apName": "Crew5AP",
+					"bodyYawLimit": 0.8,
+					"eyeHeight": 1
+				},
+				{
+					"apName": "Crew6AP",
+					"bodyYawLimit": 0.8,
+					"eyeHeight": 1
+				},
+				{
+					"apName": "Crew7AP",
+					"bodyYawLimit": 0.8,
+					"eyeHeight": 1
+				}
+			]
+		},
+		"rideableaccessories": {
+			"dropContentsOnDeath": true,
+			"wearableSlots": [
+				{
+					"code": "Pilot Seat",
+					"forCategoryCodes": [],
+					"attachmentPointCode": "PilotAP",
+					"emptyInteractPassThrough": true
+				},
+				{
+					"code": "Crew1 Seat",
+					"forCategoryCodes": [],
+					"attachmentPointCode": "Crew1AP",
+					"emptyInteractPassThrough": true
+				},
+				{
+					"code": "Crew2 Seat",
+					"forCategoryCodes": [],
+					"attachmentPointCode": "Crew2AP",
+					"emptyInteractPassThrough": true
+				},
+				{
+					"code": "Crew3 Seat",
+					"forCategoryCodes": [],
+					"attachmentPointCode": "Crew3AP",
+					"emptyInteractPassThrough": true
+				},
+				{
+					"code": "Crew4 Seat",
+					"forCategoryCodes": [],
+					"attachmentPointCode": "Crew4AP",
+					"emptyInteractPassThrough": true
+				},
+				{
+					"code": "Crew5 Seat",
+					"forCategoryCodes": [],
+					"attachmentPointCode": "Crew5AP",
+					"emptyInteractPassThrough": true
+				},
+				{
+					"code": "Crew6 Seat",
+					"forCategoryCodes": [],
+					"attachmentPointCode": "Crew6AP",
+					"emptyInteractPassThrough": true
+				},
+				{
+					"code": "Crew7 Seat",
+					"forCategoryCodes": [],
+					"attachmentPointCode": "Crew7AP",
+					"emptyInteractPassThrough": true
+				},
+				{
+					"code": "Cargo",
+					"forCategoryCodes": [
+						"chest",
+						"basket",
+						"crate"
+					],
+					"attachmentPointCode": "CargoAP",
+					"stepParentTo": {
+						"": {
+							"elementName": "CargoBox"
+						}
+					}
+				},
+				{
+					"code": "Cargo2",
+					"forCategoryCodes": [
+						"chest",
+						"basket",
+						"crate"
+					],
+					"attachmentPointCode": "Cargo2AP",
+					"stepParentTo": {
+						"": {
+							"elementName": "Cargo2Box"
+						}
+					}
+				}
+			]
+		},
+		"selectionboxes": {
+			"selectionBoxes": [
+				"PilotAP",
+				"Crew1AP",
+				"Crew2AP",
+				"Crew3AP",
+				"Crew4AP",
+				"Crew5AP",
+				"Crew6AP",
+				"Crew7AP",
+				"CargoAP",
+				"Cargo2AP"
+			]
+		}
+	},
+	"client": {
+		"size": 1,
+		"renderer": "Shape",
+		"shape": {
+			"base": "orderairships:entity/airship-warship"
+		},
+		"textures": {
+			"wood": {
+				"base": "game:block/wood/debarked/oak"
+			},
+			"planks": {
+				"base": "game:block/wood/planks/aged1"
+			},
+			"planks2": {
+				"base": "game:block/wood/planks/birch1"
+			},
+			"basket": {
+				"base": "game:block/cloth/burlap/sides"
+			},
+			"fabric": {
+				"base": "game:block/cloth/linen/normal1"
+			},
+			"band": {
+				"base": "game:block/cloth/linen/village/darkbrown"
+			},
+			"patch": {
+				"base": "game:block/cloth/linen/brown"
+			},
+			"rope": {
+				"base": "game:block/cloth/reedrope"
+			},
+			"iron": {
+				"base": "game:block/metal/sheet/iron1"
+			},
+			"rust": {
+				"base": "game:block/metal/corroded/rusty1"
+			},
+			"soot": {
+				"base": "game:block/metal/sheet/lead1"
+			}
+		},
+		"animations": [
+			{
+				"code": "propspin",
+				"animation": "propspin",
+				"animationSpeed": 0,
+				"weight": 1,
+				"blendMode": "Add"
+			}
+		],
+		"behaviors": [
+			{
+				"code": "repulseagents"
+			},
+			{
+				"code": "passivephysicsmultibox"
+			},
+			{
+				"code": "interpolateposition"
+			},
+			{
+				"code": "selectionboxes"
+			},
+			{
+				"code": "rideableaccessories"
+			},
+			{
+				"code": "creaturecarrier"
+			}
+		]
+	},
+	"server": {
+		"behaviors": [
+			{
+				"code": "repulseagents"
+			},
+			{
+				"code": "passivephysicsmultibox"
+			},
+			{
+				"code": "selectionboxes"
+			},
+			{
+				"code": "rideableaccessories"
+			},
+			{
+				"code": "creaturecarrier"
+			}
+		]
+	},
+	"sounds": {}
+}

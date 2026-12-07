@@ -19,7 +19,7 @@ public class EntityFlyingMachineSeat : EntityBoatSeat
         var vanilla = Controls.OnAction;
         Controls.OnAction = (EnumEntityAction action, bool on, ref EnumHandling handled) =>
         {
-            if (action == EnumEntityAction.Sneak && on && Entity is EntityFlyingMachine plane && plane.DismountBlocked())
+            if (action == EnumEntityAction.Sneak && on && Entity is IAircraft plane && plane.DismountBlocked())
             {
                 Warn(plane);
                 return;
@@ -28,9 +28,9 @@ public class EntityFlyingMachineSeat : EntityBoatSeat
         };
     }
 
-    void Warn(EntityFlyingMachine plane)
+    void Warn(IAircraft plane)
     {
-        if (plane.Api is not ICoreClientAPI capi || capi.World.Player?.Entity != Passenger) return;
+        if ((plane as Vintagestory.API.Common.Entities.Entity)?.Api is not ICoreClientAPI capi || capi.World.Player?.Entity != Passenger) return;
         if (capi.World.ElapsedMilliseconds - lastWarnMs < 2000) return;
         lastWarnMs = capi.World.ElapsedMilliseconds;
         capi.TriggerIngameError(this, "flyingmachine-nodismount", Lang.Get("orderairships:nodismount-air"));

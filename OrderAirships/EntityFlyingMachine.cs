@@ -24,7 +24,7 @@ namespace OrderAirships;
 /// Flymodell: flyet går dit nesa peker. Tyngdekraften virker langs banen, så stigning spiser fart og
 /// dykk gir fart. Under stallfart bærer ikke vingene: flyet synker og nesa faller av seg selv.
 /// </summary>
-public class EntityFlyingMachine : EntityBoat, ISeatInstSupplier
+public class EntityFlyingMachine : EntityBoat, ISeatInstSupplier, IAircraft
 {
     // Tuning — leses fra entity-JSON (attributes.flight), dette er fallbackene
     double maxSpeed = 0.28;       // toppfart ved full gass
@@ -359,6 +359,7 @@ public class EntityFlyingMachine : EntityBoat, ISeatInstSupplier
         base.OnGameTick(dt);
         KeepInChunkColumn();
         if (Api.Side != EnumAppSide.Server) return;
+        NpcPilotPhysics.Update(this, ref seatSupplier);
         if (fuelInv != null) { CheckFuelUser(dt); PourTick(dt); }
         // Gassen synkes til klientene (propell + røyk hos tilskuere og passasjerer)
         float synced = WatchedAttributes.GetFloat("throttle", 0);
@@ -383,6 +384,7 @@ public class EntityFlyingMachine : EntityBoat, ISeatInstSupplier
         if (index != InChunkIndex3d) World.UpdateEntityChunk(this, index); // gjør ingenting hvis kolonnen ikke er lastet
     }
     readonly EntityPos chunkPos = new();
+    IMountable? seatSupplier;
 
     public override void OnInteract(EntityAgent byEntity, ItemSlot itemslot, Vec3d hitPosition, EnumInteractMode mode)
     {

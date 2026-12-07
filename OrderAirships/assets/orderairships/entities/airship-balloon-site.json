@@ -1,0 +1,167 @@
+{
+	"code": "airship-balloon-site",
+	"class": "EntityFlyingMachineConstruction",
+	"tags": [
+		"inanimate",
+		"structure"
+	],
+	"hitboxSize": {
+		"x": 2,
+		"y": 2
+	},
+	"attributes": {
+		"spawnsEntity": "orderairships:airship-balloon",
+		"returnsItem": "orderairships:skyframe-balloon",
+		"disassemblyTools": [
+			"game:wrench-iron",
+			"game:wrench-meteoriciron",
+			"game:wrench-steel"
+		],
+		"disassembly": {
+			"seconds": 8,
+			"tickSound": "game:sounds/effect/latch",
+			"tickInterval": 0.6,
+			"doneSound": "game:sounds/player/build"
+		},
+		"spawnYawOffset": 0,
+		"stages": [
+			{
+				"addElements": [
+					"Root/S0Site"
+				]
+			},
+			{
+				"requireStacks": [
+					{
+						"type": "item",
+						"code": "game:plank-*",
+						"name": "orderairships:ingredient-planks",
+						"quantity": 16
+					},
+					{
+						"type": "item",
+						"code": "game:rope",
+						"quantity": 6
+					}
+				],
+				"addElements": [
+					"Root/S1Basket"
+				]
+			},
+			{
+				"requireStacks": [
+					{
+						"type": "item",
+						"code": "orderairships:burner",
+						"quantity": 1
+					}
+				],
+				"addElements": [
+					"Root/S2Burner"
+				]
+			},
+			{
+				"requireStacks": [
+					{
+						"type": "item",
+						"code": "game:rope",
+						"quantity": 16
+					},
+					{
+						"type": "item",
+						"code": "game:flaxtwine",
+						"quantity": 12
+					}
+				],
+				"addElements": [
+					"Root/S3Rigging"
+				]
+			},
+			{
+				"requireStacks": [
+					{
+						"type": "item",
+						"code": "orderairships:wingfabric",
+						"quantity": 36
+					}
+				],
+				"addElements": [
+					"Root/S4Envelope"
+				]
+			},
+			{
+				"requireStacks": [
+					{
+						"type": "item",
+						"code": "game:plank-*",
+						"name": "orderairships:ingredient-planks",
+						"quantity": 4
+					},
+					{
+						"type": "item",
+						"code": "game:rope",
+						"quantity": 4
+					}
+				],
+				"addElements": [
+					"Root/S5Fittings"
+				]
+			},
+			{
+				"requireStacks": [],
+				"actionLangCode": "orderairships:launch"
+			}
+		]
+	},
+	"client": {
+		"size": 1,
+		"renderer": "Shape",
+		"shape": {
+			"base": "orderairships:entity/airship-balloon-site"
+		},
+		"textures": {
+			"wood": {
+				"base": "game:block/wood/debarked/oak"
+			},
+			"planks": {
+				"base": "game:block/wood/planks/aged1"
+			},
+			"planks2": {
+				"base": "game:block/wood/planks/birch1"
+			},
+			"basket": {
+				"base": "game:block/cloth/burlap/sides"
+			},
+			"fabric": {
+				"base": "game:block/cloth/linen/normal1"
+			},
+			"band": {
+				"base": "game:block/cloth/linen/village/darkbrown"
+			},
+			"patch": {
+				"base": "game:block/cloth/linen/brown"
+			},
+			"rope": {
+				"base": "game:block/cloth/reedrope"
+			},
+			"iron": {
+				"base": "game:block/metal/sheet/iron1"
+			},
+			"rust": {
+				"base": "game:block/metal/corroded/rusty1"
+			},
+			"soot": {
+				"base": "game:block/metal/sheet/lead1"
+			}
+		},
+		"behaviors": [
+			{
+				"code": "interpolateposition"
+			}
+		]
+	},
+	"server": {
+		"behaviors": []
+	},
+	"sounds": {}
+}

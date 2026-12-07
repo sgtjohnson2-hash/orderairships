@@ -63,7 +63,7 @@ public class FlyingMachineEngineSound : IDisposable
 
         idle = capi.World.LoadSound(new SoundParams
         {
-            Location = new AssetLocation("flyingmachine", "sounds/engine/idle.ogg"),
+            Location = new AssetLocation("orderairships", "sounds/engine/idle.ogg"),
             ShouldLoop = true,
             DisposeOnFinish = false,
             Position = SoundPos(),
@@ -133,7 +133,7 @@ public class FlyingMachineEngineSound : IDisposable
         {
             start = capi.World.LoadSound(new SoundParams
             {
-                Location = new AssetLocation("flyingmachine", "sounds/engine/start.ogg"),
+                Location = new AssetLocation("orderairships", "sounds/engine/start.ogg"),
                 ShouldLoop = false,
                 DisposeOnFinish = true,
                 Position = pos,
@@ -164,7 +164,7 @@ public class FlyingMachineEngineSound : IDisposable
         coughDip = 1;
         var cough = capi.World.LoadSound(new SoundParams
         {
-            Location = new AssetLocation("flyingmachine", "sounds/engine/cough.ogg"),
+            Location = new AssetLocation("orderairships", "sounds/engine/cough.ogg"),
             DisposeOnFinish = true,
             Position = pos,
             Range = range,

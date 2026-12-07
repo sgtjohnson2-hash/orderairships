@@ -9,7 +9,7 @@ const zlib = require("zlib");
 const { execFileSync } = require("child_process");
 
 const repo = path.join(__dirname, "..");
-const assets = path.join("FlyingMachine", "assets", "flyingmachine");
+const assets = path.join("OrderAirships", "assets", "orderairships");
 const generated = [path.join(assets, "shapes"), path.join(assets, "entities"), path.join(assets, "textures", "dash")];
 
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "flyingmachine-gen-"));

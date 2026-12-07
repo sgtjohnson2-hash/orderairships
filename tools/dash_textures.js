@@ -1,4 +1,4 @@
-// Tegner urskivene til instrumentbordet → FlyingMachine/assets/flyingmachine/textures/dash/*.png
+// Tegner urskivene til instrumentbordet → OrderAirships/assets/orderairships/textures/dash/*.png
 // Kjør: node tools/dash_textures.js
 // Skivene er 64 px: messingring, gulnet papirskive, streker og tall i en 3×5-pikselskrift.
 // Vinkel 0 = rett opp, positive grader = med klokka (slik piloten ser det).
@@ -7,7 +7,7 @@ const path = require("path");
 const zlib = require("zlib");
 
 const S = 64, C = (S - 1) / 2;
-const outDir = path.join(__dirname, "..", "FlyingMachine", "assets", "flyingmachine", "textures", "dash");
+const outDir = path.join(__dirname, "..", "OrderAirships", "assets", "orderairships", "textures", "dash");
 fs.mkdirSync(outDir, { recursive: true });
 
 // ---------- PNG (RGBA)

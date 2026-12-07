@@ -5,4 +5,4 @@
 set -e
 cd "$(dirname "$0")"
 node tools/check_generated.js
-dotnet test tests/FlyingMachine.Tests "$@"
+dotnet test tests/OrderAirships.Tests "$@"

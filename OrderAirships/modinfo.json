@@ -1,0 +1,13 @@
+{
+    "$schema": "https://moddbcdn.vintagestory.at/schema/modinfo.latest.json",
+    "type": "Code",
+    "modid": "orderairships",
+    "name": "Order Airships",
+    "authors": [ "Eirik (Flying Machine)", "sgtjohnson2-hash" ],
+    "description": "Hot-air balloons, airships and an early propeller plane. Built on site, flown for real, and flyable by NPC pilots. Fork of Flying Machine.",
+    "version": "1.0.0",
+    "dependencies": {
+        "game": "1.22.0",
+        "survival": ""
+    }
+}

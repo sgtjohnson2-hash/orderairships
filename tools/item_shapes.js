@@ -1,13 +1,13 @@
 // Item-shapes (= inventar-ikonene) hentet rett fra flymodellen, så komponenten i sekken ser ut som delen på flyet.
 // Kjør ETTER flyingmachine_model.js: node tools/item_shapes.js
-//   leser  FlyingMachine/assets/flyingmachine/shapes/entity/flyingmachine.json
-//   skriver FlyingMachine/assets/flyingmachine/shapes/item/<item>.json
+//   leser  OrderAirships/assets/orderairships/shapes/entity/flyingmachine.json
+//   skriver OrderAirships/assets/orderairships/shapes/item/<item>.json
 // Hver valgt gruppe klones i full størrelse og sentreres i (8, 8, 8) px; størrelsen i GUI/hånd/bakke styres av
 // transformene i itemtypes-JSON-en (shape-elementer kan ikke skaleres).
 const fs = require("fs");
 const path = require("path");
 
-const ROOT = path.join(__dirname, "..", "FlyingMachine", "assets", "flyingmachine", "shapes");
+const ROOT = path.join(__dirname, "..", "OrderAirships", "assets", "orderairships", "shapes");
 const plane = JSON.parse(fs.readFileSync(path.join(ROOT, "entity", "flyingmachine.json"), "utf8"));
 const site = JSON.parse(fs.readFileSync(path.join(ROOT, "entity", "construction.json"), "utf8"));
 
@@ -90,7 +90,7 @@ const items = {
   chaindrive: { src: plane, names: ["CrankSprocketA", "CrankSprocketB", "PropSprocketA", "PropSprocketB", "ChainL", "ChainR"] },
   wing: { src: plane, names: ["S3LowerWing"] },
   trestles: { src: site, names: ["TrestleBar0", "TrestleLeg000", "TrestleLeg001", "TrestleLeg010", "TrestleLeg011"] },
-  flyingmachine: { src: plane, names: ["S1Frame", "S2Gear", "S3LowerWing", "S4UpperWing", "S5Engine", "S6Drive", "S7Tail", "S8Dash", "S9Seat"] },
+  orderairships: { src: plane, names: ["S1Frame", "S2Gear", "S3LowerWing", "S4UpperWing", "S5Engine", "S6Drive", "S7Tail", "S8Dash", "S9Seat"] },
   battery: { src: plane, names: ["Battery"] },
   dashboard: { src: plane, names: ["Dashboard"] },
   crankshaft: { build: crankshaft },

@@ -45,7 +45,7 @@ This runs two checks:
 
 - `node tools/check_generated.js` runs the generators in a temporary copy and fails if the
   committed shapes or textures differ from what they produce.
-- `dotnet test tests/FlyingMachine.Tests` runs [Atlas](https://github.com/Pixnop/Atlas)
+- `dotnet test tests/OrderAirships.Tests` runs [Atlas](https://github.com/Pixnop/Atlas)
   scenarios. Atlas boots a headless Vintage Story server in-process with the mod loaded.
   The scenarios cover registration, recipes, lang, fuel and refuelling, the building
   site's ground check, ownership, and build materials.

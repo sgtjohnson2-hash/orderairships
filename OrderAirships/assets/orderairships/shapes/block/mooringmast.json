@@ -1,0 +1,295 @@
+{
+	"textureWidth": 16,
+	"textureHeight": 16,
+	"textures": {
+		"wood": "game:block/wood/debarked/oak",
+		"planks": "game:block/wood/planks/aged1",
+		"planks2": "game:block/wood/planks/birch1",
+		"basket": "game:block/cloth/burlap/sides",
+		"fabric": "game:block/cloth/linen/normal1",
+		"band": "game:block/cloth/linen/village/darkbrown",
+		"patch": "game:block/cloth/linen/brown",
+		"rope": "game:block/cloth/reedrope",
+		"iron": "game:block/metal/sheet/iron1",
+		"rust": "game:block/metal/corroded/rusty1",
+		"soot": "game:block/metal/sheet/lead1"
+	},
+	"elements": [
+		{
+			"name": "Post",
+			"from": [
+				5.6,
+				0,
+				5.6
+			],
+			"to": [
+				10.4,
+				16,
+				10.4
+			],
+			"faces": {
+				"north": {
+					"texture": "#wood",
+					"uv": [
+						0,
+						0,
+						4.8,
+						16
+					]
+				},
+				"east": {
+					"texture": "#wood",
+					"uv": [
+						0,
+						0,
+						4.8,
+						16
+					]
+				},
+				"south": {
+					"texture": "#wood",
+					"uv": [
+						0,
+						0,
+						4.8,
+						16
+					]
+				},
+				"west": {
+					"texture": "#wood",
+					"uv": [
+						0,
+						0,
+						4.8,
+						16
+					]
+				},
+				"up": {
+					"texture": "#wood",
+					"uv": [
+						0,
+						0,
+						4.8,
+						4.8
+					]
+				},
+				"down": {
+					"texture": "#wood",
+					"uv": [
+						0,
+						0,
+						4.8,
+						4.8
+					]
+				}
+			}
+		},
+		{
+			"name": "Ring",
+			"from": [
+				4.48,
+				13.12,
+				4.48
+			],
+			"to": [
+				11.52,
+				14.4,
+				11.52
+			],
+			"faces": {
+				"north": {
+					"texture": "#iron",
+					"uv": [
+						0,
+						0,
+						7.04,
+						1.28
+					]
+				},
+				"east": {
+					"texture": "#iron",
+					"uv": [
+						0,
+						0,
+						7.04,
+						1.28
+					]
+				},
+				"south": {
+					"texture": "#iron",
+					"uv": [
+						0,
+						0,
+						7.04,
+						1.28
+					]
+				},
+				"west": {
+					"texture": "#iron",
+					"uv": [
+						0,
+						0,
+						7.04,
+						1.28
+					]
+				},
+				"up": {
+					"texture": "#iron",
+					"uv": [
+						0,
+						0,
+						7.04,
+						7.04
+					]
+				},
+				"down": {
+					"texture": "#iron",
+					"uv": [
+						0,
+						0,
+						7.04,
+						7.04
+					]
+				}
+			}
+		},
+		{
+			"name": "Coil",
+			"from": [
+				4.8,
+				4.8,
+				4.8
+			],
+			"to": [
+				11.2,
+				7.2,
+				11.2
+			],
+			"faces": {
+				"north": {
+					"texture": "#rope",
+					"uv": [
+						0,
+						0,
+						6.4,
+						2.4
+					]
+				},
+				"east": {
+					"texture": "#rope",
+					"uv": [
+						0,
+						0,
+						6.4,
+						2.4
+					]
+				},
+				"south": {
+					"texture": "#rope",
+					"uv": [
+						0,
+						0,
+						6.4,
+						2.4
+					]
+				},
+				"west": {
+					"texture": "#rope",
+					"uv": [
+						0,
+						0,
+						6.4,
+						2.4
+					]
+				},
+				"up": {
+					"texture": "#rope",
+					"uv": [
+						0,
+						0,
+						6.4,
+						6.4
+					]
+				},
+				"down": {
+					"texture": "#rope",
+					"uv": [
+						0,
+						0,
+						6.4,
+						6.4
+					]
+				}
+			}
+		},
+		{
+			"name": "Cleat",
+			"from": [
+				3.2,
+				9.6,
+				7.2
+			],
+			"to": [
+				12.8,
+				10.56,
+				8.8
+			],
+			"faces": {
+				"north": {
+					"texture": "#iron",
+					"uv": [
+						0,
+						0,
+						9.6,
+						0.96
+					]
+				},
+				"east": {
+					"texture": "#iron",
+					"uv": [
+						0,
+						0,
+						1.6,
+						0.96
+					]
+				},
+				"south": {
+					"texture": "#iron",
+					"uv": [
+						0,
+						0,
+						9.6,
+						0.96
+					]
+				},
+				"west": {
+					"texture": "#iron",
+					"uv": [
+						0,
+						0,
+						1.6,
+						0.96
+					]
+				},
+				"up": {
+					"texture": "#iron",
+					"uv": [
+						0,
+						0,
+						9.6,
+						1.6
+					]
+				},
+				"down": {
+					"texture": "#iron",
+					"uv": [
+						0,
+						0,
+						9.6,
+						1.6
+					]
+				}
+			}
+		}
+	]
+}

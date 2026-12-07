@@ -9,14 +9,14 @@ const zlib = require("zlib");
 const { execFileSync } = require("child_process");
 
 const repo = path.join(__dirname, "..");
-const assets = path.join("FlyingMachine", "assets", "flyingmachine");
+const assets = path.join("OrderAirships", "assets", "orderairships");
 const generated = [path.join(assets, "shapes"), path.join(assets, "entities"), path.join(assets, "textures", "dash")];
 
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "flyingmachine-gen-"));
 try {
   fs.cpSync(path.join(repo, "tools"), path.join(tmp, "tools"), { recursive: true });
   fs.cpSync(path.join(repo, assets), path.join(tmp, assets), { recursive: true });
-  for (const script of ["flyingmachine_model.js", "item_shapes.js", "dash_textures.js"]) {
+  for (const script of ["flyingmachine_model.js", "item_shapes.js", "dash_textures.js", "airship_model.js"]) {
     execFileSync(process.execPath, [path.join(tmp, "tools", script)], { stdio: ["ignore", "ignore", "inherit"] });
   }
 

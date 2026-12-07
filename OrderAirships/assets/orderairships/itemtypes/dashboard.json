@@ -1,0 +1,28 @@
+{
+	code: "dashboard",
+	shape: { base: "orderairships:item/dashboard" },
+	creativeinventory: { "general": ["*"], "items": ["*"] },
+	maxstacksize: 1,
+	materialDensity: 500,
+	// Instrumentbordet (0,19 × 0,47 × 0,88 blokker), skivene vender mot −X → y 90 snur dem mot kameraet. Ligger flatt på bakken (z −90)
+	// Item-shapen er i full størrelse (tools/item_shapes.js). GUI: skala ≈ 1,85 / lengste mål. Bakke: skala × 0,2, y = halv høyde.
+	// Hånd: translation opphever origo/skala (VS-standard (-1.5, -1.6, -1.4) ved 0.33, skalert)
+	guiTransform: {
+		translation: { x: 0, y: 0, z: 0 },
+		rotation: { x: -10, y: 70, z: 0 },
+		origin: { x: 0.5, y: 0.5, z: 0.5 },
+		scale: 2.1
+	},
+	groundTransform: {
+		translation: { x: 0, y: 0.1, z: 0 },
+		rotation: { x: 0, y: 0, z: -90 },
+		origin: { x: 0.5, y: 0.5, z: 0.5 },
+		scale: 5
+	},
+	tpHandTransform: {
+		translation: { x: -0.49, y: -0.53, z: -0.46 },
+		rotation: { x: 0, y: 180, z: 0 },
+		origin: { x: 0.5, y: 0.5, z: 0.5 },
+		scale: 1
+	}
+}

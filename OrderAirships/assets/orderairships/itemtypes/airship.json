@@ -1,0 +1,292 @@
+{
+	"code": "airship",
+	"class": "ItemBoat",
+	"variantgroups": [
+		{
+			"code": "tier",
+			"states": [
+				"tetheredballoon",
+				"balloon",
+				"airship",
+				"warship"
+			]
+		}
+	],
+	"shapeByType": {
+		"*-tetheredballoon": {
+			"base": "orderairships:entity/airship-tetheredballoon"
+		},
+		"*-balloon": {
+			"base": "orderairships:entity/airship-balloon"
+		},
+		"*-airship": {
+			"base": "orderairships:entity/airship-airship"
+		},
+		"*-warship": {
+			"base": "orderairships:entity/airship-warship"
+		}
+	},
+	"texturesByType": {
+		"*-tetheredballoon": {
+			"wood": {
+				"base": "game:block/wood/debarked/oak"
+			},
+			"planks": {
+				"base": "game:block/wood/planks/aged1"
+			},
+			"planks2": {
+				"base": "game:block/wood/planks/birch1"
+			},
+			"basket": {
+				"base": "game:block/cloth/burlap/sides"
+			},
+			"fabric": {
+				"base": "game:block/cloth/linen/normal1"
+			},
+			"band": {
+				"base": "game:block/cloth/linen/village/darkbrown"
+			},
+			"patch": {
+				"base": "game:block/cloth/linen/brown"
+			},
+			"rope": {
+				"base": "game:block/cloth/reedrope"
+			},
+			"iron": {
+				"base": "game:block/metal/sheet/iron1"
+			},
+			"rust": {
+				"base": "game:block/metal/corroded/rusty1"
+			},
+			"soot": {
+				"base": "game:block/metal/sheet/lead1"
+			}
+		},
+		"*-balloon": {
+			"wood": {
+				"base": "game:block/wood/debarked/oak"
+			},
+			"planks": {
+				"base": "game:block/wood/planks/aged1"
+			},
+			"planks2": {
+				"base": "game:block/wood/planks/birch1"
+			},
+			"basket": {
+				"base": "game:block/cloth/burlap/sides"
+			},
+			"fabric": {
+				"base": "game:block/cloth/linen/normal1"
+			},
+			"band": {
+				"base": "game:block/cloth/linen/village/darkbrown"
+			},
+			"patch": {
+				"base": "game:block/cloth/linen/brown"
+			},
+			"rope": {
+				"base": "game:block/cloth/reedrope"
+			},
+			"iron": {
+				"base": "game:block/metal/sheet/iron1"
+			},
+			"rust": {
+				"base": "game:block/metal/corroded/rusty1"
+			},
+			"soot": {
+				"base": "game:block/metal/sheet/lead1"
+			}
+		},
+		"*-airship": {
+			"wood": {
+				"base": "game:block/wood/debarked/oak"
+			},
+			"planks": {
+				"base": "game:block/wood/planks/aged1"
+			},
+			"planks2": {
+				"base": "game:block/wood/planks/birch1"
+			},
+			"basket": {
+				"base": "game:block/cloth/burlap/sides"
+			},
+			"fabric": {
+				"base": "game:block/cloth/linen/normal1"
+			},
+			"band": {
+				"base": "game:block/cloth/linen/village/darkbrown"
+			},
+			"patch": {
+				"base": "game:block/cloth/linen/brown"
+			},
+			"rope": {
+				"base": "game:block/cloth/reedrope"
+			},
+			"iron": {
+				"base": "game:block/metal/sheet/iron1"
+			},
+			"rust": {
+				"base": "game:block/metal/corroded/rusty1"
+			},
+			"soot": {
+				"base": "game:block/metal/sheet/lead1"
+			}
+		},
+		"*-warship": {
+			"wood": {
+				"base": "game:block/wood/debarked/oak"
+			},
+			"planks": {
+				"base": "game:block/wood/planks/aged1"
+			},
+			"planks2": {
+				"base": "game:block/wood/planks/birch1"
+			},
+			"basket": {
+				"base": "game:block/cloth/burlap/sides"
+			},
+			"fabric": {
+				"base": "game:block/cloth/linen/normal1"
+			},
+			"band": {
+				"base": "game:block/cloth/linen/village/darkbrown"
+			},
+			"patch": {
+				"base": "game:block/cloth/linen/brown"
+			},
+			"rope": {
+				"base": "game:block/cloth/reedrope"
+			},
+			"iron": {
+				"base": "game:block/metal/sheet/iron1"
+			},
+			"rust": {
+				"base": "game:block/metal/corroded/rusty1"
+			},
+			"soot": {
+				"base": "game:block/metal/sheet/lead1"
+			}
+		}
+	},
+	"heldTpIdleAnimation": "holdunderarm",
+	"maxstacksize": 1,
+	"materialDensity": 1,
+	"creativeinventory": {
+		"general": [
+			"*"
+		],
+		"items": [
+			"*"
+		]
+	},
+	"guiTransformByType": {
+		"*-tetheredballoon": {
+			"translation": {
+				"x": 0,
+				"y": 0,
+				"z": 0
+			},
+			"rotation": {
+				"x": -22.6,
+				"y": -45,
+				"z": 0
+			},
+			"origin": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			},
+			"scale": 0.16
+		},
+		"*-balloon": {
+			"translation": {
+				"x": 0,
+				"y": 0,
+				"z": 0
+			},
+			"rotation": {
+				"x": -22.6,
+				"y": -45,
+				"z": 0
+			},
+			"origin": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			},
+			"scale": 0.13
+		},
+		"*-airship": {
+			"translation": {
+				"x": 0,
+				"y": 0,
+				"z": 0
+			},
+			"rotation": {
+				"x": -22.6,
+				"y": -45,
+				"z": 0
+			},
+			"origin": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			},
+			"scale": 0.07
+		},
+		"*-warship": {
+			"translation": {
+				"x": 0,
+				"y": 0,
+				"z": 0
+			},
+			"rotation": {
+				"x": -22.6,
+				"y": -45,
+				"z": 0
+			},
+			"origin": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			},
+			"scale": 0.045
+		}
+	},
+	"groundTransform": {
+		"translation": {
+			"x": 0,
+			"y": 0,
+			"z": 0
+		},
+		"rotation": {
+			"x": 0,
+			"y": 0,
+			"z": 0
+		},
+		"origin": {
+			"x": 0.5,
+			"y": 0,
+			"z": 0.5
+		},
+		"scale": 0.5
+	},
+	"tpHandTransform": {
+		"translation": {
+			"x": -1,
+			"y": -1,
+			"z": -1
+		},
+		"rotation": {
+			"x": 0,
+			"y": 180,
+			"z": 0
+		},
+		"origin": {
+			"x": 0.5,
+			"y": 0.5,
+			"z": 0.5
+		},
+		"scale": 0.1
+	}
+}

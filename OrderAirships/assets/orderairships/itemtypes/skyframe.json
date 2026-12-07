@@ -1,0 +1,103 @@
+{
+	"code": "skyframe",
+	"class": "ItemFlyingMachineTrestles",
+	"variantgroups": [
+		{
+			"code": "tier",
+			"states": [
+				"tetheredballoon",
+				"balloon",
+				"airship",
+				"warship"
+			]
+		}
+	],
+	"attributesByType": {
+		"*-tetheredballoon": {
+			"spawnsEntity": "orderairships:airship-tetheredballoon-site",
+			"siteSize": 7,
+			"clearance": 10
+		},
+		"*-balloon": {
+			"spawnsEntity": "orderairships:airship-balloon-site",
+			"siteSize": 9,
+			"clearance": 12
+		},
+		"*-airship": {
+			"spawnsEntity": "orderairships:airship-airship-site",
+			"siteSize": 15,
+			"clearance": 10
+		},
+		"*-warship": {
+			"spawnsEntity": "orderairships:airship-warship-site",
+			"siteSize": 25,
+			"clearance": 14
+		}
+	},
+	"shape": {
+		"base": "orderairships:item/trestles"
+	},
+	"creativeinventory": {
+		"general": [
+			"*"
+		],
+		"items": [
+			"*"
+		]
+	},
+	"maxstacksize": 1,
+	"guiTransform": {
+		"translation": {
+			"x": 0,
+			"y": 0,
+			"z": 0
+		},
+		"rotation": {
+			"x": -22.6,
+			"y": -45,
+			"z": 0
+		},
+		"origin": {
+			"x": 0.5,
+			"y": 0.5,
+			"z": 0.5
+		},
+		"scale": 1.15
+	},
+	"groundTransform": {
+		"translation": {
+			"x": 0,
+			"y": 0.43,
+			"z": 0
+		},
+		"rotation": {
+			"x": 0,
+			"y": 0,
+			"z": 0
+		},
+		"origin": {
+			"x": 0.5,
+			"y": 0.5,
+			"z": 0.5
+		},
+		"scale": 3
+	},
+	"tpHandTransform": {
+		"translation": {
+			"x": -0.83,
+			"y": -0.88,
+			"z": -0.77
+		},
+		"rotation": {
+			"x": 0,
+			"y": 180,
+			"z": 0
+		},
+		"origin": {
+			"x": 0.5,
+			"y": 0.5,
+			"z": 0.5
+		},
+		"scale": 0.6
+	}
+}

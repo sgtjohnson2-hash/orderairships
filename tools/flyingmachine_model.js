@@ -1,7 +1,7 @@
 // Genererer den ekte FlyingMachine-modellen: grov biplan i tre, lin og jern, Vintage Story-stil.
 // Kjør: node tools/flyingmachine_model.js
-//   → FlyingMachine/assets/flyingmachine/shapes/entity/flyingmachine.json         (flyet, S1–S8)
-//   → FlyingMachine/assets/flyingmachine/shapes/entity/construction.json   (byggeplassen, S0Site–S9Seat)
+//   → OrderAirships/assets/orderairships/shapes/entity/flyingmachine.json         (flyet, S1–S8)
+//   → OrderAirships/assets/orderairships/shapes/entity/construction.json   (byggeplassen, S0Site–S9Seat)
 // Begge bygges fra de samme delene, så byggeplassen og flyet aldri kan gli fra hverandre.
 //
 // Designramme: mål i blokker, (0,0,0) = bakkenivå midt under flyet, nesa mot +X, opp = +Y, høyre = +Z.
@@ -544,19 +544,19 @@ const textures = {
   blanket: "game:block/cloth/wool/green2",
   // Instrumentbordet (skivene tegnes av tools/dash_textures.js)
   brass: "game:block/metal/sheet/brass1",
-  needle: "flyingmachine:dash/needle",
-  needlered: "flyingmachine:dash/needlered",
-  dialspeed: "flyingmachine:dash/speed",
-  dialalt: "flyingmachine:dash/altimeter",
-  dialfuel: "flyingmachine:dash/fuel",
-  dialcompass: "flyingmachine:dash/compass",
-  dialvario: "flyingmachine:dash/vario",
+  needle: "orderairships:dash/needle",
+  needlered: "orderairships:dash/needlered",
+  dialspeed: "orderairships:dash/speed",
+  dialalt: "orderairships:dash/altimeter",
+  dialfuel: "orderairships:dash/fuel",
+  dialcompass: "orderairships:dash/compass",
+  dialvario: "orderairships:dash/vario",
   ceramic: "game:block/clay/hardened/brown",
-  diallamps: "flyingmachine:dash/lamps",
-  lampredoff: "flyingmachine:dash/lampredoff",
-  lampredon: "flyingmachine:dash/lampredon",
-  lampamberoff: "flyingmachine:dash/lampamberoff",
-  lampamberon: "flyingmachine:dash/lampamberon"
+  diallamps: "orderairships:dash/lamps",
+  lampredoff: "orderairships:dash/lampredoff",
+  lampredon: "orderairships:dash/lampredon",
+  lampamberoff: "orderairships:dash/lampamberoff",
+  lampamberon: "orderairships:dash/lampamberon"
 };
 
 const steps = [
@@ -623,7 +623,7 @@ const rounds = resolveZFighting(shapeWith(true, true));
 const worst = [...pushed].sort((x, y) => y[1] - x[1]);
 console.log(`Z-fighting løst på ${rounds} runder: ${pushed.size} elementer justert, mest ${worst.slice(0, 6).map(([e, n]) => e.name + "×" + n).join(", ")}`);
 
-const outDir = path.join(__dirname, "..", "FlyingMachine", "assets", "flyingmachine", "shapes", "entity");
+const outDir = path.join(__dirname, "..", "OrderAirships", "assets", "orderairships", "shapes", "entity");
 const write = (file, obj) => {
   fs.writeFileSync(path.join(outDir, file), JSON.stringify(obj, null, "\t") + "\n");
   let n = 0;
@@ -632,7 +632,7 @@ const write = (file, obj) => {
   console.log(`Skrev ${file} (${n} synlige elementer)`);
 };
 write("flyingmachine.json", shapeWith(false));
-const entDir = path.join(__dirname, "..", "FlyingMachine", "assets", "flyingmachine", "entities");
+const entDir = path.join(__dirname, "..", "OrderAirships", "assets", "orderairships", "entities");
 for (const ef of ["flyingmachine.json", "flyingmachineconstruction.json"]) {
   const p = path.join(entDir, ef), src = fs.readFileSync(p, "utf8");
   // Finn client.textures-blokka og erstatt den (klammer telles, JSON-en har kommentarer)

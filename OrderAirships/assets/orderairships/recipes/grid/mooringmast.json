@@ -1,0 +1,39 @@
+[
+	{
+		"ingredientPattern": "RNR,_B_,_B_",
+		"ingredients": {
+			"R": {
+				"type": "item",
+				"code": "game:rope",
+				"quantity": 2
+			},
+			"N": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-*",
+				"name": "nailmetal",
+				"allowedVariants": [
+					"copper",
+					"tinbronze",
+					"bismuthbronze",
+					"blackbronze",
+					"iron",
+					"meteoriciron",
+					"steel"
+				],
+				"quantity": 1
+			},
+			"B": {
+				"type": "block",
+				"code": "game:supportbeam-*",
+				"quantity": 1
+			}
+		},
+		"width": 3,
+		"height": 3,
+		"output": {
+			"type": "block",
+			"code": "orderairships:mooringmast",
+			"quantity": 1
+		}
+	}
+]

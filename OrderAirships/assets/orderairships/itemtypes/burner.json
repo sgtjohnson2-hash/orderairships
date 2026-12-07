@@ -1,0 +1,27 @@
+{
+	"code": "burner",
+	"shape": {
+		"base": "orderairships:item/burner"
+	},
+	"textures": {
+		"iron": {
+			"base": "game:block/metal/sheet/iron1"
+		},
+		"soot": {
+			"base": "game:block/metal/sheet/lead1"
+		},
+		"rust": {
+			"base": "game:block/metal/corroded/rusty1"
+		}
+	},
+	"creativeinventory": {
+		"general": [
+			"*"
+		],
+		"items": [
+			"*"
+		]
+	},
+	"maxstacksize": 4,
+	"materialDensity": 2000
+}

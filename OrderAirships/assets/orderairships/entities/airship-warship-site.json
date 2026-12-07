@@ -1,0 +1,260 @@
+{
+	"code": "airship-warship-site",
+	"class": "EntityFlyingMachineConstruction",
+	"tags": [
+		"inanimate",
+		"structure"
+	],
+	"hitboxSize": {
+		"x": 2.6,
+		"y": 2
+	},
+	"attributes": {
+		"spawnsEntity": "orderairships:airship-warship",
+		"returnsItem": "orderairships:skyframe-warship",
+		"disassemblyTools": [
+			"game:wrench-iron",
+			"game:wrench-meteoriciron",
+			"game:wrench-steel"
+		],
+		"disassembly": {
+			"seconds": 8,
+			"tickSound": "game:sounds/effect/latch",
+			"tickInterval": 0.6,
+			"doneSound": "game:sounds/player/build"
+		},
+		"spawnYawOffset": 0,
+		"stages": [
+			{
+				"addElements": [
+					"Root/S0Site"
+				]
+			},
+			{
+				"requireStacks": [
+					{
+						"type": "block",
+						"code": "game:supportbeam-*",
+						"name": "orderairships:ingredient-supportbeams",
+						"quantity": 16,
+						"storeWildCard": "wood"
+					},
+					{
+						"type": "item",
+						"code": "game:plank-*",
+						"name": "orderairships:ingredient-planks",
+						"quantity": 48
+					},
+					{
+						"type": "item",
+						"code": "game:metalnailsandstrips-*",
+						"name": "orderairships:ingredient-nails",
+						"allowedVariants": [
+							"iron",
+							"meteoriciron",
+							"steel"
+						],
+						"quantity": 8
+					},
+					{
+						"type": "item",
+						"code": "game:metalplate-*",
+						"name": "orderairships:ingredient-plates",
+						"allowedVariants": [
+							"iron",
+							"meteoriciron",
+							"steel"
+						],
+						"quantity": 4
+					}
+				],
+				"addElements": [
+					"Root/S1Hull"
+				]
+			},
+			{
+				"requireStacks": [
+					{
+						"type": "item",
+						"code": "orderairships:burner",
+						"quantity": 3
+					},
+					{
+						"type": "item",
+						"code": "orderairships:wingfabric",
+						"quantity": 4
+					}
+				],
+				"addElements": [
+					"Root/S2Burners"
+				]
+			},
+			{
+				"requireStacks": [
+					{
+						"type": "block",
+						"code": "game:supportbeam-*",
+						"name": "orderairships:ingredient-supportbeams",
+						"quantity": 12
+					},
+					{
+						"type": "item",
+						"code": "game:stick",
+						"quantity": 48
+					}
+				],
+				"addElements": [
+					"Root/S3Keel"
+				]
+			},
+			{
+				"requireStacks": [
+					{
+						"type": "item",
+						"code": "game:rope",
+						"quantity": 48
+					},
+					{
+						"type": "item",
+						"code": "game:flaxtwine",
+						"quantity": 32
+					}
+				],
+				"addElements": [
+					"Root/S4Rigging"
+				]
+			},
+			{
+				"requireStacks": [
+					{
+						"type": "item",
+						"code": "orderairships:wingfabric",
+						"quantity": 128
+					}
+				],
+				"addElements": [
+					"Root/S5Envelope"
+				]
+			},
+			{
+				"requireStacks": [
+					{
+						"type": "item",
+						"code": "game:plank-*",
+						"name": "orderairships:ingredient-planks",
+						"quantity": 16
+					},
+					{
+						"type": "item",
+						"code": "orderairships:wingfabric",
+						"quantity": 16
+					},
+					{
+						"type": "item",
+						"code": "game:rope",
+						"quantity": 8
+					}
+				],
+				"addElements": [
+					"Root/S6Tail"
+				]
+			},
+			{
+				"requireStacks": [
+					{
+						"type": "item",
+						"code": "orderairships:engine",
+						"quantity": 2
+					},
+					{
+						"type": "item",
+						"code": "orderairships:chaindrive",
+						"quantity": 4
+					},
+					{
+						"type": "item",
+						"code": "orderairships:propeller",
+						"quantity": 4
+					}
+				],
+				"addElements": [
+					"Root/S7Engines"
+				]
+			},
+			{
+				"requireStacks": [
+					{
+						"type": "block",
+						"code": "game:chair-*",
+						"name": "orderairships:ingredient-chair",
+						"quantity": 4
+					},
+					{
+						"type": "item",
+						"code": "game:plank-*",
+						"name": "orderairships:ingredient-planks",
+						"quantity": 8
+					}
+				],
+				"addElements": [
+					"Root/S8Seats"
+				]
+			},
+			{
+				"requireStacks": [],
+				"actionLangCode": "orderairships:launch"
+			}
+		]
+	},
+	"client": {
+		"size": 1,
+		"renderer": "Shape",
+		"shape": {
+			"base": "orderairships:entity/airship-warship-site"
+		},
+		"textures": {
+			"wood": {
+				"base": "game:block/wood/debarked/oak"
+			},
+			"planks": {
+				"base": "game:block/wood/planks/aged1"
+			},
+			"planks2": {
+				"base": "game:block/wood/planks/birch1"
+			},
+			"basket": {
+				"base": "game:block/cloth/burlap/sides"
+			},
+			"fabric": {
+				"base": "game:block/cloth/linen/normal1"
+			},
+			"band": {
+				"base": "game:block/cloth/linen/village/darkbrown"
+			},
+			"patch": {
+				"base": "game:block/cloth/linen/brown"
+			},
+			"rope": {
+				"base": "game:block/cloth/reedrope"
+			},
+			"iron": {
+				"base": "game:block/metal/sheet/iron1"
+			},
+			"rust": {
+				"base": "game:block/metal/corroded/rusty1"
+			},
+			"soot": {
+				"base": "game:block/metal/sheet/lead1"
+			}
+		},
+		"behaviors": [
+			{
+				"code": "interpolateposition"
+			}
+		]
+	},
+	"server": {
+		"behaviors": []
+	},
+	"sounds": {}
+}
